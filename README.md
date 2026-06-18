@@ -3,9 +3,6 @@
 
 A responsive replication of the Udemy homepage built to practice semantic HTML5 structure, Flexbox, and CSS Grid layout techniques.
 
-##  Live Demo
-https://nafeestaj24-del.github.io/Udemy-clone-/
----
 
 ##  Tech Stack
 * **HTML5:** Semantic structural layout (`<header>`, `<nav>`, `<main>`, `<footer>`)
